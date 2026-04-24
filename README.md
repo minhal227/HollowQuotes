@@ -1,0 +1,2 @@
+# HollowQuotes
+Daily Quotes
